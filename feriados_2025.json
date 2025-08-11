@@ -1,0 +1,19 @@
+{
+  "nacionais": [
+    {"data_iso":"2025-01-01","nome":"Confraternização Universal","tipo":"Feriado","observacao":""},
+    {"data_iso":"2025-04-21","nome":"Tiradentes","tipo":"Feriado","observacao":""},
+    {"data_iso":"2025-05-01","nome":"Dia do Trabalho","tipo":"Feriado","observacao":""},
+    {"data_iso":"2025-09-07","nome":"Independência do Brasil","tipo":"Feriado","observacao":""},
+    {"data_iso":"2025-10-12","nome":"Nossa Senhora Aparecida","tipo":"Feriado","observacao":""},
+    {"data_iso":"2025-11-02","nome":"Finados","tipo":"Feriado","observacao":""},
+    {"data_iso":"2025-11-15","nome":"Proclamação da República","tipo":"Feriado","observacao":""},
+    {"data_iso":"2025-12-25","nome":"Natal","tipo":"Feriado","observacao":""}
+  ],
+  "estaduais": [
+    {"uf":"SP","data_iso":"2025-07-09","nome":"Revolução Constitucionalista","tipo":"Feriado","observacao":""},
+    {"uf":"RJ","data_iso":"2025-04-23","nome":"São Jorge","tipo":"Feriado","observacao":""},
+    {"uf":"MG","data_iso":"2025-04-21","nome":"Dia de Tiradentes (MG)","tipo":"Feriado","observacao":""}
+    // ... adicione mais conforme necessidade
+  ],
+  "municipais": []
+}
